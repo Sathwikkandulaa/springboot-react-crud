@@ -1,0 +1,9 @@
+# Ignore Eclipse, Maven, Node 
+.metadata/ 
+bin/ 
+target/ 
+node_modules/ 
+dist/ 
+.classpath 
+.project 
+.settings/ 

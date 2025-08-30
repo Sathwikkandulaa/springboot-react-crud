@@ -1,5 +1,0 @@
-package com.example.springboot_curd.repository;
-
-public interface UserRepository {
-
-}
