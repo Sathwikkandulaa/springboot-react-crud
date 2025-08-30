@@ -1,0 +1,9 @@
+@SpringBootApplication
+@EntityScan(basePackages = "com.example.springboot_crud.entity")
+@EnableJpaRepositories(basePackages = "com.example.springboot_crud.repository")
+@ComponentScan(basePackages = "com.example.springboot_crud")
+public class SpringbootCrudApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(SpringbootCrudApplication.class, args);
+    }
+}
